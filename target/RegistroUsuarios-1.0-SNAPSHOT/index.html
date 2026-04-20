@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registro</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #dbeafe, #fce7f3);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+
+        form {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 300px;
+        }
+
+        h1 {
+            font-size: 22px;
+            margin-bottom: 25px;
+            color: #444;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+
+        input:focus {
+            border-color: #7c3aed;
+            outline: none;
+            box-shadow: 0px 0px 5px rgba(124,58,237,0.3);
+        }
+
+        input[type="submit"] {
+            background: #7c3aed;
+            color: white;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        input[type="submit"]:hover {
+            background: #5b21b6;
+            transform: scale(1.03);
+        }
+    </style>
+
+</head>
+<body>
+
+<form action="./Ingresar" method="post">
+
+    <h1>Holi mundo, bienvenidos a mi formulario :) </h1>
+    
+    <br><br>
+
+<a href="listaUsuarios.jsp">
+<button>Ver usuarios registrados </button>
+</a>
+
+    <input type="text" placeholder="Usuario" name="usuario" required>
+
+    <input type="password" placeholder="Clave" name="clave" required>
+
+    <input type="submit" value="Ingresar">
+
+</form>
+
+</body>
+</html>
